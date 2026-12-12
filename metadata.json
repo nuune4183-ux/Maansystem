@@ -1,0 +1,6 @@
+{
+  "name": "Athenaeum Library",
+  "description": "A professional Library Management System with real-time catalog search, member book requests, notifications, and role-based administrator management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
